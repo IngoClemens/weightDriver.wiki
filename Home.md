@@ -12,6 +12,8 @@ For more complex setups the RBF mode delivers the best way of interpolating an a
 
 [RBF mode overview on YouTube](https://youtu.be/Z3NTbN-nPWw)
 
+[Vector Angle Setup on YouTube](https://youtu.be/TDJzXgtiWvM)
+
 The RBF mode of the weightDriver is also supported through the more advanced [RBF Manager](https://www.youtube.com/watch?v=VyWCaE-YOwk) of the [mGear rigging framework](http://www.mgear-framework.com).
 
 The weightDriver node is also part of the [SHAPES](http://www.braverabbit.com/shapes/) plug-in, our advanced blend shape editor for Maya. If you have SHAPES installed you already have the weightDriver node available.
